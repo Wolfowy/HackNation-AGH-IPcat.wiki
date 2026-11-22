@@ -1,4 +1,4 @@
-# Dokumentacja WebScan
+# Dokumentacja ip_cat
 
 - [ip_cat — dokumentacja techniczna](https://github.com/Wolfowy/HackNation-AGH-IPcat/wiki/DOKUMENTACJA-TECHNICZNA)
 - [Skanowanie własnej sieci lokalnej](https://github.com/Wolfowy/HackNation-AGH-IPcat/wiki/LOCAL-NETWORK)
