@@ -7,4 +7,4 @@
 - [Rozszerzalne narzędzia skanujące (manifesty)](https://github.com/Wolfowy/HackNation-AGH-IPcat/wiki/TOOLS)
 - [Publikacja dokumentacji w GitHub Wiki](https://github.com/Wolfowy/HackNation-AGH-IPcat/wiki/WIKI)
 
-Źródłem dokumentacji są [pliki Markdown w docs](https://github.com/Wolfowy/HackNation-AGH-IPcat/tree/main/docs). Zmiany należy wprowadzać w repozytorium; publikacja Wiki odbywa się automatycznie.
+Źródłem dokumentacji są [pliki Markdown w docs](https://github.com/Wolfowy/HackNation-AGH-IPcat/tree/main/docs).
