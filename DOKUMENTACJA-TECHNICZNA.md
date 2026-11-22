@@ -4,7 +4,7 @@ Rozproszony system inwentaryzacji infrastruktury i analizy powierzchni ataku
 
 ## 1. Przeznaczenie i zakres
 
-WebScan służy do cyklicznego wykrywania hostów i usług w rozległych sieciach, identyfikowania technologii oraz porównywania obserwacji w czasie. Centralny serwer zarządza zakresem, harmonogramami i wynikami, a agenci wykonują pomiary z przypisanych segmentów sieci. System przechowuje historię obserwacji oraz oddzielne metadane analityczne, które można edytować również podczas trwającego skanu.
+ip_cat służy do cyklicznego wykrywania hostów i usług w rozległych sieciach, identyfikowania technologii oraz porównywania obserwacji w czasie. Centralny serwer zarządza zakresem, harmonogramami i wynikami, a agenci wykonują pomiary z przypisanych segmentów sieci. System przechowuje historię obserwacji oraz oddzielne metadane analityczne, które można edytować również podczas trwającego skanu.
 
 Dokument opisuje implementację prototypu zadania „Attack Surface Intelligence” dla CBI AGH. Zakres wynika z rozdziałów 2–6 pełnej treści zadania: discovery ponad 10 000 adresów, ograniczanie ruchu, okna czasowe, fingerprinting, własne sygnatury, import i eksport, porównywanie skanów, RBAC oraz ochrona przechowywanych danych. Dokumentacja dotyczy serwera, agentów, kontraktów integracyjnych i procedur eksploatacyjnych. Operacje użytkownika opisano przez ich znaczenie oraz endpointy API; rozmieszczenie elementów panelu może się zmieniać niezależnie od backendu.
 
@@ -688,7 +688,7 @@ Integrację z sieciami przygotowanymi przez organizatora opisuje [deploy/organiz
 - [TestLab](https://github.com/Wolfowy/HackNation-AGH-IPcat/blob/63bc0e00f2bc50b4466e2193f24f613afa248236/tests/TestLab/README.md) — usługi kontrolne.
 - [Laboratorium organizatora](https://github.com/Wolfowy/HackNation-AGH-IPcat/blob/63bc0e00f2bc50b4466e2193f24f613afa248236/deploy/organizer-lab/README.md) — wdrożenie w zewnętrznych sieciach testowych.
 
-Wersje bibliotek .NET określa `Directory.Packages.props`, SDK `global.json`, a wersje pobieranych narzędzi i sumy SHA-256 Dockerfile agenta. Manifesty wybierają lokalnie zainstalowane narzędzia. Obraz wykorzystuje m.in. nmap, masscan, naabu, httpx, nuclei, tlsx i nerva, których warunki licencyjne obowiązują niezależnie od kodu WebScan.
+Wersje bibliotek .NET określa `Directory.Packages.props`, SDK `global.json`, a wersje pobieranych narzędzi i sumy SHA-256 Dockerfile agenta. Manifesty wybierają lokalnie zainstalowane narzędzia. Obraz wykorzystuje m.in. nmap, masscan, naabu, httpx, nuclei, tlsx i nerva, których warunki licencyjne obowiązują niezależnie od kodu ip_cat.
 
 Pakiet Nuclei zawiera wskazanie pochodzenia i licencję MIT w `src/Server/Modules/Signatures/Packs/nuclei-safe/LICENSE.md`. Fingerprinty Rapid7 recog zawierają licencję BSD-2-Clause w `src/Server/Modules/Discovery/Fingerprinting/Recog/LICENSE`. Masscan jest narzędziem AGPL-3.0, a nerva Apache-2.0. Przy dystrybucji należy zachować oznaczenia i materiały licencyjne komponentów zewnętrznych; dokumentacja nie zmienia ich warunków ani nie nadaje nowej licencji całemu repozytorium.
 
